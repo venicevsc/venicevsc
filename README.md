@@ -1,22 +1,18 @@
-# Hi, I'm Venice 👋
+# Hi, I'm Venice! These are just a few solutions to the little problems I've encountered in college
 
-I like building things that make people laugh, and then making sure they actually work.
+## Things I've Made!
+[Where'd It Go?](https://github.com/venicevsc/whered-it-go): sometimes money just disappears and I find myself asking Where'd It Go? So I built this to figure that out.
+[**Thai Mixer**](https://github.com/venicevsc/thai-mixer): a QR-code mixer game for the first Thai club mixer I hosted, with bingo, challenges, photo and video uploads, and a live projector feed. This was such a hit!
 
-## The Humor Project
+## About The Humor Project
 
-A semester of designing with generative AI: four connected apps with real sign-in, a real database and
-real users giving me feedback.
+The Humor Project is a semester-long project from my Design for Generative AI course. Over the semester I built and deployed four web apps around one question: can AI be funny, and how do you get people to care enough to tell you?
 
-| Project | What it is |
+| App | What it does |
 | --- | --- |
-| [**Tamagotchi Humor Study**](https://github.com/venicevsc/tamagotchi-humor-study) | I noticed people could skip through a humor study without reading, so I gave them a Tamagotchi that dies if they do |
-| [**Venice-Style Jokes**](https://github.com/venicevsc/venice-style-jokes) | AI captions inspired by the deadpan dad jokes my friend Dirk and I text each other |
-| [**Humor Chains**](https://github.com/venicevsc/humorchains) | A builder for multi-step AI prompt chains |
-| [**Humor Admin**](https://github.com/venicevsc/humoradmin) | Role-based admin panel, secured down to the database rows |
-
-## Also
-
-[**Thai Mixer**](https://github.com/venicevsc/thai-mixer): a QR-code mixer game for a Thai club, with
-bingo, challenges, photo and video uploads, and a live projector feed.
+| [Tamagotchi Humor Study](https://github.com/venicevsc/tamagotchi-humor-study) | A humor study with a pet that dies if you skip without reading. My own idea, to fix people rushing through the course study. Built on the course's study app. |
+| [Venice-Style Jokes](https://github.com/venicevsc/venice-style-jokes) | AI photo captions inspired by the deadpan dad jokes my friend Dirk and I text each other |
+| [Humor Chains](https://github.com/venicevsc/humorchains) | A tool for building multi-step AI prompt chains |
+| [Humor Admin](https://github.com/venicevsc/humoradmin) | An admin panel for managing users, content and AI models |
 
 **I work with:** TypeScript · React · Next.js · Supabase (Postgres, auth, row-level security) · Gemini · Vercel
