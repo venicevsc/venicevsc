@@ -1,5 +1,5 @@
-### Hi, I'm Venice!
-These are just a few solutions to the little problems I've encountered in college
+### Venice (Sinara) C.
+Hi! These are just a few solutions to the little problems I've encountered in college. 
 
 #### Things I've Made!
 - [**Where'd It Go?**](https://github.com/venicevsc/whered-it-go): sometimes money just disappears and I find myself asking Where'd It Go? So I built this to figure that out.
